@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dev",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "source ~/.nvm/nvm.sh && nvm use 20.19.2 >/dev/null 2>&1 && exec npm run dev"
+      ],
+      "port": 3000
+    }
+  ]
+}
